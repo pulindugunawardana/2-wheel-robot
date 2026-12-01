@@ -15,7 +15,7 @@ git clone https://github.com/pulindugunawardana/2-wheel-robot.git
 
 ### 2. Run the program
 
-- Run the program with the arduino IDE.
+- Run the program with the Arduino IDE.
 
 ## Objective
 
@@ -23,11 +23,12 @@ git clone https://github.com/pulindugunawardana/2-wheel-robot.git
 
 ## Circuit Diagram
 
-
+<img width="9137" height="6632" alt="2-wheel" src="https://github.com/user-attachments/assets/2249cd96-0237-42ea-a7cb-149c55c9b731" />
 
 ## Results
 
-
+<img width="3024" height="3024" alt="WhatsApp Image 2026-12-01 at 23 15 37(1)" src="https://github.com/user-attachments/assets/bf0c9b9a-75f5-4075-aaca-db5fcd56e783" />
+<img width="3024" height="3024" alt="WhatsApp Image 2026-12-01 at 23 15 37" src="https://github.com/user-attachments/assets/0e3b1635-39de-4c74-bcd4-480b40cbe273" />
 
 ## Next Steps
 
