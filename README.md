@@ -1,5 +1,5 @@
 # 2-wheel-robot
-A two wheel differential-drive robot built using arduino. This project explores motor control, input handling and differential steering. This is an introductory project to mobile robotics. 
+A two wheel differential-drive robot built using Arduino. This project explores motor control, input handling and differential steering. This is an introductory project to mobile robotics. 
 
 **Status:** `v1.0`  
 **Started:**  `01/12/2026`
